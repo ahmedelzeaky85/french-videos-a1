@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day08-s01",
    "fr": "rouge",
    "ar": "أحمر",
-   "bytes": 7872
+   "bytes": 9024
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day08-s02",
    "fr": "bleu",
    "ar": "أزرق",
-   "bytes": 6144
+   "bytes": 8832
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day08-s03",
    "fr": "vert",
    "ar": "أخضر",
-   "bytes": 6528
+   "bytes": 8832
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day08-s04",
    "fr": "jaune",
    "ar": "أصفر",
-   "bytes": 7872
+   "bytes": 8832
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day08-s05",
    "fr": "noir",
    "ar": "أسود",
-   "bytes": 7872
+   "bytes": 8832
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day08-s06",
    "fr": "blanc",
    "ar": "أبيض",
-   "bytes": 8640
+   "bytes": 7104
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day08-s07",
    "fr": "La voiture est rouge.",
    "ar": "العربية حمرا",
-   "bytes": 10560
+   "bytes": 15168
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day08-s08",
    "fr": "Le ciel est bleu.",
    "ar": "السما زرقا",
-   "bytes": 9024
+   "bytes": 12288
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day08-s09",
    "fr": "Mon sac est noir.",
    "ar": "شنطتي سودا",
-   "bytes": 15552
+   "bytes": 13632
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day08-s10",
    "fr": "J'aime le vert.",
    "ar": "بحب الأخضر",
-   "bytes": 9600
+   "bytes": 9984
   }
  ]
 }

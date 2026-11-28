@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day11-s01",
    "fr": "Où est la banque ?",
    "ar": "فين البنك؟",
-   "bytes": 8256
+   "bytes": 12288
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day11-s02",
    "fr": "C'est à gauche.",
    "ar": "على الشمال",
-   "bytes": 7872
+   "bytes": 10752
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day11-s03",
    "fr": "C'est à droite.",
    "ar": "على اليمين",
-   "bytes": 8640
+   "bytes": 11712
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day11-s04",
    "fr": "Tout droit.",
    "ar": "على طول",
-   "bytes": 7488
+   "bytes": 9984
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day11-s05",
    "fr": "C'est loin ?",
    "ar": "بعيد؟",
-   "bytes": 6720
+   "bytes": 8832
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day11-s06",
    "fr": "C'est près d'ici.",
    "ar": "قريب من هنا",
-   "bytes": 10560
+   "bytes": 10368
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day11-s07",
    "fr": "Tournez à la rue suivante.",
    "ar": "لف عند الشارع الجاي",
-   "bytes": 14976
+   "bytes": 14592
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day11-s08",
    "fr": "la gare",
    "ar": "المحطة",
-   "bytes": 7488
+   "bytes": 10368
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day11-s09",
    "fr": "l'hôpital",
    "ar": "المستشفى",
-   "bytes": 8064
+   "bytes": 12288
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day11-s10",
    "fr": "l'école",
    "ar": "المدرسة",
-   "bytes": 6336
+   "bytes": 9984
   }
  ]
 }

@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day07-s01",
    "fr": "C'est ma famille.",
    "ar": "دي عيلتي",
-   "bytes": 10560
+   "bytes": 12672
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day07-s02",
    "fr": "Voici mon père.",
    "ar": "ده أبويا",
-   "bytes": 9792
+   "bytes": 11904
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day07-s03",
    "fr": "Voici ma mère.",
    "ar": "دي أمي",
-   "bytes": 9600
+   "bytes": 11328
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day07-s04",
    "fr": "J'ai un grand frère.",
    "ar": "عندي أخ أكبر",
-   "bytes": 960
+   "bytes": 12672
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day07-s05",
    "fr": "Ma sœur est petite.",
    "ar": "أختي صغيرة",
-   "bytes": 12288
+   "bytes": 15168
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day07-s06",
    "fr": "Mon grand-père est gentil.",
    "ar": "جدي طيب",
-   "bytes": 15168
+   "bytes": 14208
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day07-s07",
    "fr": "Ma grand-mère cuisine bien.",
    "ar": "جدتي بتطبخ حلو",
-   "bytes": 14016
+   "bytes": 17472
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day07-s08",
    "fr": "Mon oncle habite au Caire.",
    "ar": "عمي بيسكن في القاهرة",
-   "bytes": 13056
+   "bytes": 16512
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day07-s09",
    "fr": "Ma tante est médecin.",
    "ar": "خالتي دكتورة",
-   "bytes": 12288
+   "bytes": 14784
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day07-s10",
    "fr": "Mes parents travaillent.",
    "ar": "أهلي بيشتغلوا",
-   "bytes": 13632
+   "bytes": 13248
   }
  ]
 }

@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day02-s01",
    "fr": "zéro",
    "ar": "صفر",
-   "bytes": 7296
+   "bytes": 9792
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day02-s02",
    "fr": "un",
    "ar": "واحد",
-   "bytes": 6336
+   "bytes": 6912
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day02-s03",
    "fr": "deux",
    "ar": "اتنين",
-   "bytes": 5376
+   "bytes": 8832
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day02-s04",
    "fr": "trois",
    "ar": "تلاتة",
-   "bytes": 5184
+   "bytes": 8448
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day02-s05",
    "fr": "quatre",
    "ar": "أربعة",
-   "bytes": 6144
+   "bytes": 8832
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day02-s06",
    "fr": "cinq",
    "ar": "خمسة",
-   "bytes": 7296
+   "bytes": 10368
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day02-s07",
    "fr": "six",
    "ar": "ستة",
-   "bytes": 11904
+   "bytes": 8448
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day02-s08",
    "fr": "sept",
    "ar": "سبعة",
-   "bytes": 7680
+   "bytes": 9024
   },
   {
    "line": 9,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day02-s10",
    "fr": "neuf",
    "ar": "تسعة",
-   "bytes": 960
+   "bytes": 9408
   }
  ]
 }

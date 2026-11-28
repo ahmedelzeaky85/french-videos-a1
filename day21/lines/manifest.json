@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day21-s01",
    "fr": "Je cherche une chemise.",
    "ar": "بدور على قميص",
-   "bytes": 11904
+   "bytes": 15168
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day21-s02",
    "fr": "Quelle taille ?",
    "ar": "أنهي مقاس؟",
-   "bytes": 6912
+   "bytes": 9024
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day21-s03",
    "fr": "Je porte du quarante.",
    "ar": "بلبس أربعين",
-   "bytes": 12864
+   "bytes": 14592
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day21-s04",
    "fr": "Je peux l'essayer ?",
    "ar": "أقدر أجربه؟",
-   "bytes": 8832
+   "bytes": 10944
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day21-s05",
    "fr": "Il est trop grand.",
    "ar": "كبير قوي",
-   "bytes": 8064
+   "bytes": 9408
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day21-s06",
    "fr": "Elle est trop petite.",
    "ar": "صغيرة قوي",
-   "bytes": 10752
+   "bytes": 11712
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day21-s07",
    "fr": "C'est en solde.",
    "ar": "ده تخفيضات",
-   "bytes": 9408
+   "bytes": 10944
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day21-s08",
    "fr": "Je prends les chaussures noires.",
    "ar": "هاخد الجزمة السودا",
-   "bytes": 11520
+   "bytes": 14592
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day21-s09",
    "fr": "Vous acceptez les cartes ?",
    "ar": "بتقبلوا كروت؟",
-   "bytes": 11136
+   "bytes": 13824
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day21-s10",
    "fr": "Voici votre sac.",
    "ar": "ده كيسك",
-   "bytes": 9792
+   "bytes": 13824
   }
  ]
 }

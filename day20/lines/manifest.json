@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day20-s01",
    "fr": "J'habite dans un appartement.",
    "ar": "بسكن في شقة",
-   "bytes": 14400
+   "bytes": 15168
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day20-s02",
    "fr": "Il y a trois chambres.",
    "ar": "فيه تلات أوض",
-   "bytes": 12864
+   "bytes": 14784
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day20-s03",
    "fr": "La cuisine est grande.",
    "ar": "المطبخ كبير",
-   "bytes": 14976
+   "bytes": 15552
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day20-s04",
    "fr": "Le salon est lumineux.",
    "ar": "الصالة منورة",
-   "bytes": 13824
+   "bytes": 18432
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day20-s05",
    "fr": "Où est la salle de bain ?",
    "ar": "فين الحمام؟",
-   "bytes": 960
+   "bytes": 12288
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day20-s06",
    "fr": "Il y a un balcon.",
    "ar": "فيه بلكونة",
-   "bytes": 9792
+   "bytes": 12672
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day20-s07",
    "fr": "Le canapé est confortable.",
    "ar": "الكنبة مريحة",
-   "bytes": 18240
+   "bytes": 18624
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day20-s08",
    "fr": "La clé est sur la table.",
    "ar": "المفتاح على الترابيزة",
-   "bytes": 14976
+   "bytes": 15744
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day20-s09",
    "fr": "Ouvre la fenêtre.",
    "ar": "افتح الشباك",
-   "bytes": 10176
+   "bytes": 12288
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day20-s10",
    "fr": "Bienvenue chez moi.",
    "ar": "أهلاً بيك في بيتي",
-   "bytes": 10944
+   "bytes": 13248
   }
  ]
 }

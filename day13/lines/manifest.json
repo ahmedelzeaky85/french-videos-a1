@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day13-s01",
    "fr": "Je travaille dans une banque.",
    "ar": "بشتغل في بنك",
-   "bytes": 14208
+   "bytes": 14592
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day13-s02",
    "fr": "Il est ingénieur.",
    "ar": "هو مهندس",
-   "bytes": 9984
+   "bytes": 10368
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day13-s03",
    "fr": "Elle est infirmière.",
    "ar": "هي ممرضة",
-   "bytes": 13056
+   "bytes": 11904
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day13-s04",
    "fr": "Quel est votre métier ?",
    "ar": "شغلك إيه؟",
-   "bytes": 10944
+   "bytes": 12288
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day13-s05",
    "fr": "Je suis professeur.",
    "ar": "أنا مدرس",
-   "bytes": 12480
+   "bytes": 13632
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day13-s06",
    "fr": "Je commence à huit heures.",
    "ar": "ببدأ الساعة تمانية",
-   "bytes": 11520
+   "bytes": 14208
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day13-s07",
    "fr": "Je finis à cinq heures.",
    "ar": "بخلص الساعة خمسة",
-   "bytes": 12288
+   "bytes": 15168
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day13-s08",
    "fr": "J'ai une réunion aujourd'hui.",
    "ar": "عندي اجتماع النهارده",
-   "bytes": 13056
+   "bytes": 16512
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day13-s09",
    "fr": "Mon bureau est près d'ici.",
    "ar": "مكتبي قريب من هنا",
-   "bytes": 14016
+   "bytes": 14208
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day13-s10",
    "fr": "J'aime mon travail.",
    "ar": "بحب شغلي",
-   "bytes": 10752
+   "bytes": 12288
   }
  ]
 }

@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day01-s01",
    "fr": "Bonjour.",
    "ar": "صباح الخير، مرحباً",
-   "bytes": 7104
+   "bytes": 9984
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day01-s02",
    "fr": "Bonsoir.",
    "ar": "مساء الخير",
-   "bytes": 7488
+   "bytes": 9024
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day01-s03",
    "fr": "Salut !",
    "ar": "أهلاً، بين الأصحاب",
-   "bytes": 6144
+   "bytes": 7872
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day01-s04",
    "fr": "Comment ça va ?",
    "ar": "إزيك؟ عامل إيه؟",
-   "bytes": 8064
+   "bytes": 9984
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day01-s05",
    "fr": "Ça va bien, merci.",
    "ar": "كويس، شكراً",
-   "bytes": 11904
+   "bytes": 13248
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day01-s06",
    "fr": "Et toi ?",
    "ar": "وإنت؟",
-   "bytes": 6144
+   "bytes": 8448
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day01-s07",
    "fr": "Je m'appelle Sara.",
    "ar": "اسمي سارة",
-   "bytes": 10368
+   "bytes": 12672
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day01-s08",
    "fr": "Comment tu t'appelles ?",
    "ar": "اسمك إيه؟",
-   "bytes": 9216
+   "bytes": 10752
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day01-s09",
    "fr": "Enchanté.",
    "ar": "اتشرفت بيك",
-   "bytes": 7104
+   "bytes": 9984
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day01-s10",
    "fr": "Au revoir.",
    "ar": "مع السلامة",
-   "bytes": 9024
+   "bytes": 8064
   }
  ]
 }

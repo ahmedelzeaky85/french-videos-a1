@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day23-s01",
    "fr": "Je vais à l'école.",
    "ar": "رايح المدرسة",
-   "bytes": 14208
+   "bytes": 13632
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day23-s02",
    "fr": "Tu vas où ?",
    "ar": "رايح فين؟",
-   "bytes": 6912
+   "bytes": 9408
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day23-s03",
    "fr": "Il va au marché.",
    "ar": "رايح السوق",
-   "bytes": 11136
+   "bytes": 12288
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day23-s04",
    "fr": "Nous allons à la plage.",
    "ar": "رايحين الشاطئ",
-   "bytes": 12480
+   "bytes": 18048
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day23-s05",
    "fr": "Je veux un café.",
    "ar": "عايز قهوة",
-   "bytes": 10368
+   "bytes": 12672
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day23-s06",
    "fr": "Tu veux venir ?",
    "ar": "عايز تيجي؟",
-   "bytes": 8064
+   "bytes": 9984
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day23-s07",
    "fr": "Elle veut dormir.",
    "ar": "عايزة تنام",
-   "bytes": 12096
+   "bytes": 13248
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day23-s08",
    "fr": "Ils veulent partir.",
    "ar": "عايزين يمشوا",
-   "bytes": 10752
+   "bytes": 10944
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day23-s09",
    "fr": "Je peux entrer ?",
    "ar": "أقدر أدخل؟",
-   "bytes": 8256
+   "bytes": 10752
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day23-s10",
    "fr": "On y va !",
    "ar": "يلا بينا!",
-   "bytes": 7104
+   "bytes": 7872
   }
  ]
 }

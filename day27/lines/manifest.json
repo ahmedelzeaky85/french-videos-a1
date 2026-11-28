@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "fr-a1-day27-s01",
+   "fr": "Une table pour quatre.",
+   "ar": "ترابيزة لأربعة",
+   "bytes": 15744
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "fr-a1-day27-s02",
+   "fr": "Je voudrais réserver.",
+   "ar": "عايز أحجز",
+   "bytes": 13824
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "fr-a1-day27-s03",
+   "fr": "Quel est le plat du jour ?",
+   "ar": "إيه طبق اليوم؟",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "fr-a1-day27-s04",
+   "fr": "Je prends le poisson.",
+   "ar": "هاخد السمك",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "fr-a1-day27-s05",
+   "fr": "Pour moi, la salade.",
+   "ar": "ليّا السلطة",
+   "bytes": 14784
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "fr-a1-day27-s06",
+   "fr": "Sans oignons, s'il vous plaît.",
+   "ar": "من غير بصل لو سمحت",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "fr-a1-day27-s07",
+   "fr": "De l'eau plate ou gazeuse ?",
+   "ar": "مية عادية ولا غازية؟",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "fr-a1-day27-s08",
+   "fr": "C'était très bon.",
+   "ar": "كان حلو قوي",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "fr-a1-day27-s09",
+   "fr": "Je peux avoir l'addition ?",
+   "ar": "ممكن الحساب؟",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "fr-a1-day27-s10",
+   "fr": "Le service est compris.",
+   "ar": "الخدمة محسوبة",
+   "bytes": 14592
+  }
+ ]
+}

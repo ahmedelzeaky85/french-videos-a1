@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day16-s01",
    "fr": "Qui est-ce ?",
    "ar": "مين ده؟",
-   "bytes": 7296
+   "bytes": 10368
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day16-s02",
    "fr": "Qu'est-ce que c'est ?",
    "ar": "ده إيه؟",
-   "bytes": 8064
+   "bytes": 9792
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day16-s03",
    "fr": "Où habites-tu ?",
    "ar": "بتسكن فين؟",
-   "bytes": 8448
+   "bytes": 10368
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day16-s04",
    "fr": "Quand est-ce que tu arrives ?",
    "ar": "هتوصل إمتى؟",
-   "bytes": 10944
+   "bytes": 12864
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day16-s05",
    "fr": "Pourquoi tu es triste ?",
    "ar": "ليه حزين؟",
-   "bytes": 11520
+   "bytes": 11904
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day16-s06",
    "fr": "Parce que je suis fatigué.",
    "ar": "علشان أنا تعبان",
-   "bytes": 17472
+   "bytes": 15744
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day16-s07",
    "fr": "Comment ça marche ?",
    "ar": "ده بيشتغل إزاي؟",
-   "bytes": 9216
+   "bytes": 10752
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day16-s08",
    "fr": "Combien de personnes ?",
    "ar": "كام شخص؟",
-   "bytes": 9600
+   "bytes": 11712
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day16-s09",
    "fr": "Quel est ton nom ?",
    "ar": "اسمك إيه؟",
-   "bytes": 8064
+   "bytes": 10752
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day16-s10",
    "fr": "Tu peux m'aider ?",
    "ar": "ينفع تساعدني؟",
-   "bytes": 7104
+   "bytes": 9408
   }
  ]
 }

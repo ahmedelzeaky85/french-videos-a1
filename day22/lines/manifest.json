@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day22-s01",
    "fr": "J'aime lire.",
    "ar": "بحب أقرا",
-   "bytes": 9408
+   "bytes": 13248
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day22-s02",
    "fr": "Je joue au football.",
    "ar": "بلعب كورة",
-   "bytes": 11136
+   "bytes": 13248
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day22-s03",
    "fr": "Elle aime nager.",
    "ar": "بتحب تعوم",
-   "bytes": 9216
+   "bytes": 11328
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day22-s04",
    "fr": "Nous aimons voyager.",
    "ar": "بنحب نسافر",
-   "bytes": 12096
+   "bytes": 14784
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day22-s05",
    "fr": "Je fais du sport le matin.",
    "ar": "بعمل رياضة الصبح",
-   "bytes": 12480
+   "bytes": 17472
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day22-s06",
    "fr": "Tu fais quoi le week-end ?",
    "ar": "بتعمل إيه في الويك إند؟",
-   "bytes": 10560
+   "bytes": 12288
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day22-s07",
    "fr": "Je vais au cinéma.",
    "ar": "رايح السينما",
-   "bytes": 9984
+   "bytes": 12864
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day22-s08",
    "fr": "Il joue de la guitare.",
    "ar": "بيعزف جيتار",
-   "bytes": 12480
+   "bytes": 14592
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day22-s09",
    "fr": "Je préfère la musique.",
    "ar": "أفضّل الموسيقى",
-   "bytes": 11136
+   "bytes": 13632
   },
   {
    "line": 10,

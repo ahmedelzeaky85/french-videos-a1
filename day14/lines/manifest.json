@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day14-s01",
    "fr": "Je me lève à sept heures.",
    "ar": "بصحى الساعة سبعة",
-   "bytes": 12288
+   "bytes": 12864
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day14-s02",
    "fr": "Je prends une douche.",
    "ar": "باخد دش",
-   "bytes": 11904
+   "bytes": 12288
   },
   {
    "line": 3,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day14-s04",
    "fr": "Je vais au travail en bus.",
    "ar": "بروح الشغل بالأتوبيس",
-   "bytes": 18624
+   "bytes": 15744
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day14-s05",
    "fr": "Je déjeune à midi.",
    "ar": "بتغدى الضهر",
-   "bytes": 14400
+   "bytes": 14592
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day14-s06",
    "fr": "Je rentre à la maison.",
    "ar": "برجع البيت",
-   "bytes": 11520
+   "bytes": 12672
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day14-s07",
    "fr": "Je dîne avec ma famille.",
    "ar": "بتعشى مع عيلتي",
-   "bytes": 13056
+   "bytes": 16704
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day14-s08",
    "fr": "Je regarde la télévision.",
    "ar": "بتفرج على التلفزيون",
-   "bytes": 12480
+   "bytes": 16512
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day14-s09",
    "fr": "Je me couche à onze heures.",
    "ar": "بنام الساعة إحداشر",
-   "bytes": 16896
+   "bytes": 15744
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day14-s10",
    "fr": "Bonne nuit.",
    "ar": "تصبح على خير",
-   "bytes": 6720
+   "bytes": 8064
   }
  ]
 }
