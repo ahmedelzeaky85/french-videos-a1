@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "fr-a1-day19-s01",
+   "fr": "Il fait beau aujourd'hui.",
+   "ar": "الجو حلو النهارده",
+   "bytes": 14016
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "fr-a1-day19-s02",
+   "fr": "Il pleut.",
+   "ar": "بتمطر",
+   "bytes": 8064
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "fr-a1-day19-s03",
+   "fr": "Il fait chaud en été.",
+   "ar": "الجو حر في الصيف",
+   "bytes": 15744
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "fr-a1-day19-s04",
+   "fr": "Il fait froid en hiver.",
+   "ar": "الجو برد في الشتا",
+   "bytes": 13248
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "fr-a1-day19-s05",
+   "fr": "Il y a du vent.",
+   "ar": "فيه هوا",
+   "bytes": 12096
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "fr-a1-day19-s06",
+   "fr": "Il y a du soleil.",
+   "ar": "فيه شمس",
+   "bytes": 15936
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "fr-a1-day19-s07",
+   "fr": "Quel temps fait-il ?",
+   "ar": "الجو عامل إزاي؟",
+   "bytes": 10368
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "fr-a1-day19-s08",
+   "fr": "Le printemps est ma saison préférée.",
+   "ar": "الربيع فصلي المفضل",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "fr-a1-day19-s09",
+   "fr": "Prends un parapluie.",
+   "ar": "خد شمسية",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "fr-a1-day19-s10",
+   "fr": "La neige est belle.",
+   "ar": "التلج حلو",
+   "bytes": 15744
+  }
+ ]
+}
