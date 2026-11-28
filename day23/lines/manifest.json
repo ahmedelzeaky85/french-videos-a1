@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "fr-a1-day23-s01",
+   "fr": "Je vais à l'école.",
+   "ar": "رايح المدرسة",
+   "bytes": 12480
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "fr-a1-day23-s02",
+   "fr": "Tu vas où ?",
+   "ar": "رايح فين؟",
+   "bytes": 10944
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "fr-a1-day23-s03",
+   "fr": "Il va au marché.",
+   "ar": "رايح السوق",
+   "bytes": 12480
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "fr-a1-day23-s04",
+   "fr": "Nous allons à la plage.",
+   "ar": "رايحين الشاطئ",
+   "bytes": 16704
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "fr-a1-day23-s05",
+   "fr": "Je veux un café.",
+   "ar": "عايز قهوة",
+   "bytes": 13056
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "fr-a1-day23-s06",
+   "fr": "Tu veux venir ?",
+   "ar": "عايز تيجي؟",
+   "bytes": 7680
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "fr-a1-day23-s07",
+   "fr": "Elle veut dormir.",
+   "ar": "عايزة تنام",
+   "bytes": 11328
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "fr-a1-day23-s08",
+   "fr": "Ils veulent partir.",
+   "ar": "عايزين يمشوا",
+   "bytes": 15360
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "fr-a1-day23-s09",
+   "fr": "Je peux entrer ?",
+   "ar": "أقدر أدخل؟",
+   "bytes": 11520
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "fr-a1-day23-s10",
+   "fr": "On y va !",
+   "ar": "يلا بينا!",
+   "bytes": 8640
+  }
+ ]
+}
