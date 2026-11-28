@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day04-s01",
    "fr": "J'ai un frère.",
    "ar": "عندي أخ",
-   "bytes": 14592
+   "bytes": 9984
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day04-s02",
    "fr": "Tu as une sœur ?",
    "ar": "عندك أخت؟",
-   "bytes": 12288
+   "bytes": 7680
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day04-s03",
    "fr": "Il a une voiture.",
    "ar": "عنده عربية",
-   "bytes": 11904
+   "bytes": 9984
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day04-s04",
    "fr": "Elle a deux enfants.",
    "ar": "عندها ولدين",
-   "bytes": 14016
+   "bytes": 11328
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day04-s05",
    "fr": "Nous avons une maison.",
    "ar": "عندنا بيت",
-   "bytes": 13824
+   "bytes": 13248
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day04-s06",
    "fr": "Vous avez le temps ?",
    "ar": "عندكم وقت؟",
-   "bytes": 9024
+   "bytes": 7872
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day04-s07",
    "fr": "Ils ont faim.",
    "ar": "هم جعانين",
-   "bytes": 24960
+   "bytes": 9408
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day04-s08",
    "fr": "J'ai soif.",
    "ar": "أنا عطشان",
-   "bytes": 20736
+   "bytes": 9408
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day04-s09",
    "fr": "J'ai froid.",
    "ar": "أنا برده",
-   "bytes": 9408
+   "bytes": 11712
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day04-s10",
    "fr": "J'ai chaud.",
    "ar": "أنا حران",
-   "bytes": 7296
+   "bytes": 9408
   }
  ]
 }
