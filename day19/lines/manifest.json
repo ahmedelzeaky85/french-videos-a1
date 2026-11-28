@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day19-s01",
    "fr": "Il fait beau aujourd'hui.",
    "ar": "الجو حلو النهارده",
-   "bytes": 14016
+   "bytes": 12480
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day19-s02",
    "fr": "Il pleut.",
    "ar": "بتمطر",
-   "bytes": 8064
+   "bytes": 6912
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day19-s03",
    "fr": "Il fait chaud en été.",
    "ar": "الجو حر في الصيف",
-   "bytes": 15744
+   "bytes": 14016
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day19-s04",
    "fr": "Il fait froid en hiver.",
    "ar": "الجو برد في الشتا",
-   "bytes": 13248
+   "bytes": 15552
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day19-s05",
    "fr": "Il y a du vent.",
    "ar": "فيه هوا",
-   "bytes": 12096
+   "bytes": 9408
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day19-s06",
    "fr": "Il y a du soleil.",
    "ar": "فيه شمس",
-   "bytes": 15936
+   "bytes": 9792
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day19-s07",
    "fr": "Quel temps fait-il ?",
    "ar": "الجو عامل إزاي؟",
-   "bytes": 10368
+   "bytes": 9408
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day19-s08",
    "fr": "Le printemps est ma saison préférée.",
    "ar": "الربيع فصلي المفضل",
-   "bytes": 21312
+   "bytes": 18240
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day19-s09",
    "fr": "Prends un parapluie.",
    "ar": "خد شمسية",
-   "bytes": 12288
+   "bytes": 10752
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day19-s10",
    "fr": "La neige est belle.",
    "ar": "التلج حلو",
-   "bytes": 15744
+   "bytes": 15360
   }
  ]
 }
