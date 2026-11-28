@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "fr-a1-day21-s01",
+   "fr": "Je cherche une chemise.",
+   "ar": "بدور على قميص",
+   "bytes": 13248
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "fr-a1-day21-s02",
+   "fr": "Quelle taille ?",
+   "ar": "أنهي مقاس؟",
+   "bytes": 9024
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "fr-a1-day21-s03",
+   "fr": "Je porte du quarante.",
+   "ar": "بلبس أربعين",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "fr-a1-day21-s04",
+   "fr": "Je peux l'essayer ?",
+   "ar": "أقدر أجربه؟",
+   "bytes": 10944
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "fr-a1-day21-s05",
+   "fr": "Il est trop grand.",
+   "ar": "كبير قوي",
+   "bytes": 12480
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "fr-a1-day21-s06",
+   "fr": "Elle est trop petite.",
+   "ar": "صغيرة قوي",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "fr-a1-day21-s07",
+   "fr": "C'est en solde.",
+   "ar": "ده تخفيضات",
+   "bytes": 9984
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "fr-a1-day21-s08",
+   "fr": "Je prends les chaussures noires.",
+   "ar": "هاخد الجزمة السودا",
+   "bytes": 19200
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "fr-a1-day21-s09",
+   "fr": "Vous acceptez les cartes ?",
+   "ar": "بتقبلوا كروت؟",
+   "bytes": 11520
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "fr-a1-day21-s10",
+   "fr": "Voici votre sac.",
+   "ar": "ده كيسك",
+   "bytes": 14208
+  }
+ ]
+}
