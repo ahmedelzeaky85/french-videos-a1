@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day15-s01",
    "fr": "Je parle français.",
    "ar": "بتكلم فرنسي",
-   "bytes": 12480
+   "bytes": 10368
   },
   {
    "line": 2,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day15-s03",
    "fr": "Il habite au Caire.",
    "ar": "هو ساكن في القاهرة",
-   "bytes": 14016
+   "bytes": 15360
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day15-s04",
    "fr": "Nous mangeons ensemble.",
    "ar": "بناكل مع بعض",
-   "bytes": 16896
+   "bytes": 12288
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day15-s05",
    "fr": "Vous travaillez ici ?",
    "ar": "بتشتغلوا هنا؟",
-   "bytes": 16896
+   "bytes": 10368
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day15-s06",
    "fr": "Ils regardent un film.",
    "ar": "بيتفرجوا على فيلم",
-   "bytes": 15360
+   "bytes": 12864
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day15-s07",
    "fr": "J'écoute de la musique.",
    "ar": "بسمع موسيقى",
-   "bytes": 15936
+   "bytes": 13632
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day15-s08",
    "fr": "Elle chante bien.",
    "ar": "بتغني حلو",
-   "bytes": 15552
+   "bytes": 9024
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day15-s09",
    "fr": "Nous cherchons un hôtel.",
    "ar": "بندور على فندق",
-   "bytes": 13824
+   "bytes": 12864
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day15-s10",
    "fr": "Je n'aime pas le froid.",
    "ar": "مش بحب البرد",
-   "bytes": 16320
+   "bytes": 10752
   }
  ]
 }
