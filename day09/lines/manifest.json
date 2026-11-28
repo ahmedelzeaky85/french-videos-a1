@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-a1-day09-s01",
+   "fr": "Quelle heure est-il ?",
+   "ar": "الساعة كام؟",
+   "bytes": 12096
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-a1-day09-s02",
+   "fr": "Il est huit heures.",
+   "ar": "الساعة تمانية",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-a1-day09-s03",
+   "fr": "Il est midi.",
+   "ar": "الضهر",
+   "bytes": 10176
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-a1-day09-s04",
+   "fr": "Il est minuit.",
+   "ar": "منتصف الليل",
+   "bytes": 18048
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-a1-day09-s05",
+   "fr": "lundi",
+   "ar": "الاتنين",
+   "bytes": 7680
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-a1-day09-s06",
+   "fr": "mardi",
+   "ar": "التلات",
+   "bytes": 8256
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-a1-day09-s07",
+   "fr": "mercredi",
+   "ar": "الأربع",
+   "bytes": 18240
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-a1-day09-s08",
+   "fr": "jeudi",
+   "ar": "الخميس",
+   "bytes": 8640
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-a1-day09-s09",
+   "fr": "vendredi",
+   "ar": "الجمعة",
+   "bytes": 20736
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-a1-day09-s10",
+   "fr": "samedi",
+   "ar": "السبت",
+   "bytes": 9984
+  }
+ ]
+}
