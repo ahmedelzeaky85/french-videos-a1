@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day03-s01",
    "fr": "Je suis étudiant.",
    "ar": "أنا طالب",
-   "bytes": 12864
+   "bytes": 11520
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day03-s02",
    "fr": "Tu es professeur.",
    "ar": "إنت مدرس",
-   "bytes": 13248
+   "bytes": 10368
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day03-s03",
    "fr": "Il est content.",
    "ar": "هو مبسوط",
-   "bytes": 12672
+   "bytes": 9600
   },
   {
    "line": 4,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day03-s05",
    "fr": "Nous sommes amis.",
    "ar": "إحنا أصحاب",
-   "bytes": 14400
+   "bytes": 9216
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day03-s06",
    "fr": "Vous êtes prêts ?",
    "ar": "انتوا جاهزين؟",
-   "bytes": 8640
+   "bytes": 7872
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day03-s07",
    "fr": "Ils sont là.",
    "ar": "هم هنا",
-   "bytes": 13632
+   "bytes": 7680
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day03-s08",
    "fr": "Je suis égyptien.",
    "ar": "أنا مصري",
-   "bytes": 9984
+   "bytes": 11328
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day03-s09",
    "fr": "Elle est française.",
    "ar": "هي فرنسية",
-   "bytes": 15360
+   "bytes": 11904
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day03-s10",
    "fr": "Je ne suis pas fatigué.",
    "ar": "أنا مش تعبان",
-   "bytes": 14016
+   "bytes": 10560
   }
  ]
 }
