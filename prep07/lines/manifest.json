@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep07-line001.mp3",
+   "sentence_id": "fr-prep07-s01",
+   "fr": "lundi",
+   "ar": "الإتنين",
+   "bytes": 16896
+  },
+  {
+   "line": 2,
+   "file": "prep07-line002.mp3",
+   "sentence_id": "fr-prep07-s02",
+   "fr": "mardi",
+   "ar": "التلات",
+   "bytes": 18816
+  },
+  {
+   "line": 3,
+   "file": "prep07-line003.mp3",
+   "sentence_id": "fr-prep07-s03",
+   "fr": "mercredi",
+   "ar": "الأربع",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "prep07-line004.mp3",
+   "sentence_id": "fr-prep07-s04",
+   "fr": "jeudi",
+   "ar": "الخميس",
+   "bytes": 17088
+  },
+  {
+   "line": 5,
+   "file": "prep07-line005.mp3",
+   "sentence_id": "fr-prep07-s05",
+   "fr": "vendredi",
+   "ar": "الجمعة",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "prep07-line006.mp3",
+   "sentence_id": "fr-prep07-s06",
+   "fr": "samedi",
+   "ar": "السبت",
+   "bytes": 19392
+  },
+  {
+   "line": 7,
+   "file": "prep07-line007.mp3",
+   "sentence_id": "fr-prep07-s07",
+   "fr": "dimanche",
+   "ar": "الحد",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "prep07-line008.mp3",
+   "sentence_id": "fr-prep07-s08",
+   "fr": "aujourd'hui",
+   "ar": "النهارده",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "prep07-line009.mp3",
+   "sentence_id": "fr-prep07-s09",
+   "fr": "demain",
+   "ar": "بكره",
+   "bytes": 14208
+  },
+  {
+   "line": 10,
+   "file": "prep07-line010.mp3",
+   "sentence_id": "fr-prep07-s10",
+   "fr": "hier",
+   "ar": "إمبارح",
+   "bytes": 18240
+  }
+ ]
+}
