@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day09-s01",
    "fr": "Quelle heure est-il ?",
    "ar": "الساعة كام؟",
-   "bytes": 12096
+   "bytes": 8832
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day09-s02",
    "fr": "Il est huit heures.",
    "ar": "الساعة تمانية",
-   "bytes": 19584
+   "bytes": 11712
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day09-s03",
    "fr": "Il est midi.",
    "ar": "الضهر",
-   "bytes": 10176
+   "bytes": 8832
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day09-s04",
    "fr": "Il est minuit.",
    "ar": "منتصف الليل",
-   "bytes": 18048
+   "bytes": 9216
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day09-s05",
    "fr": "lundi",
    "ar": "الاتنين",
-   "bytes": 7680
+   "bytes": 6528
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day09-s06",
    "fr": "mardi",
    "ar": "التلات",
-   "bytes": 8256
+   "bytes": 8640
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day09-s07",
    "fr": "mercredi",
    "ar": "الأربع",
-   "bytes": 18240
+   "bytes": 8064
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day09-s08",
    "fr": "jeudi",
    "ar": "الخميس",
-   "bytes": 8640
+   "bytes": 7488
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day09-s09",
    "fr": "vendredi",
    "ar": "الجمعة",
-   "bytes": 20736
+   "bytes": 8832
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day09-s10",
    "fr": "samedi",
    "ar": "السبت",
-   "bytes": 9984
+   "bytes": 7488
   }
  ]
 }
