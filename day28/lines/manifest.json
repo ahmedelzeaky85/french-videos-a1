@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "fr-a1-day28-s01",
+   "fr": "Je suis content.",
+   "ar": "أنا مبسوط",
+   "bytes": 12288
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "fr-a1-day28-s02",
+   "fr": "Je suis triste aujourd'hui.",
+   "ar": "أنا حزين النهارده",
+   "bytes": 16512
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "fr-a1-day28-s03",
+   "fr": "Je pense que c'est bien.",
+   "ar": "أعتقد إنه كويس",
+   "bytes": 15168
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "fr-a1-day28-s04",
+   "fr": "Je suis d'accord.",
+   "ar": "أنا موافق",
+   "bytes": 9408
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "fr-a1-day28-s05",
+   "fr": "Je ne suis pas d'accord.",
+   "ar": "أنا مش موافق",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "fr-a1-day28-s06",
+   "fr": "À mon avis, c'est difficile.",
+   "ar": "في رأيي ده صعب",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "fr-a1-day28-s07",
+   "fr": "C'est intéressant.",
+   "ar": "ده مثير للاهتمام",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "fr-a1-day28-s08",
+   "fr": "J'ai peur.",
+   "ar": "أنا خايف",
+   "bytes": 9984
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "fr-a1-day28-s09",
+   "fr": "Je suis très fier de toi.",
+   "ar": "أنا فخور بيك قوي",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "fr-a1-day28-s10",
+   "fr": "Ça me fait plaisir.",
+   "ar": "ده بيسعدني",
+   "bytes": 11712
+  }
+ ]
+}
