@@ -1,7 +1,7 @@
 {
  "level": "a1",
  "day": 24,
- "count": 20,
+ "count": 34,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day24-s01",
    "fr": "Sara, il fait beau aujourd'hui.",
    "ar": "سارة، الجو حلو النهارده.",
-   "bytes": 26688
+   "bytes": 23808
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day24-s02",
    "fr": "Oui, il y a du soleil.",
    "ar": "أيوه، فيه شمس.",
-   "bytes": 28224
+   "bytes": 15744
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day24-s03",
    "fr": "Tu veux venir à la plage ?",
    "ar": "عايزة تيجي الشاطئ؟",
-   "bytes": 19968
+   "bytes": 14784
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day24-s04",
    "fr": "Oui, je vais chercher mon sac.",
    "ar": "أيوه، هروح أجيب شنطتي.",
-   "bytes": 23232
+   "bytes": 15168
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day24-s05",
    "fr": "Tu aimes nager ?",
    "ar": "بتحبي تعومي؟",
-   "bytes": 15744
+   "bytes": 10944
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day24-s06",
    "fr": "J'adore nager. Et toi ?",
    "ar": "بموت في العوم. وإنت؟",
-   "bytes": 24384
+   "bytes": 17088
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day24-s07",
    "fr": "Je préfère jouer au football.",
    "ar": "أفضّل ألعب كورة.",
-   "bytes": 22464
+   "bytes": 14784
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day24-s08",
    "fr": "Il fait chaud en été.",
    "ar": "الجو حر في الصيف.",
-   "bytes": 19968
+   "bytes": 13824
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day24-s09",
    "fr": "Je cherche une chemise. Quelle taille ?",
    "ar": "بدور على قميص. أنهي مقاس؟",
-   "bytes": 30144
+   "bytes": 24384
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day24-s10",
    "fr": "Je peux l'essayer ?",
    "ar": "أقدر أجربه؟",
-   "bytes": 14592
+   "bytes": 10368
   },
   {
    "line": 11,
@@ -90,7 +90,7 @@
    "sentence_id": "fr-a1-day24-s11",
    "fr": "Il est trop grand.",
    "ar": "كبير قوي.",
-   "bytes": 15744
+   "bytes": 14784
   },
   {
    "line": 12,
@@ -98,7 +98,7 @@
    "sentence_id": "fr-a1-day24-s12",
    "fr": "Vous acceptez les cartes ?",
    "ar": "بتقبلوا كروت؟",
-   "bytes": 18624
+   "bytes": 13632
   },
   {
    "line": 13,
@@ -106,7 +106,7 @@
    "sentence_id": "fr-a1-day24-s13",
    "fr": "Oui, voici votre sac.",
    "ar": "أيوه، ده كيسك.",
-   "bytes": 23424
+   "bytes": 14784
   },
   {
    "line": 14,
@@ -114,7 +114,7 @@
    "sentence_id": "fr-a1-day24-s14",
    "fr": "Chez moi, la cuisine est grande.",
    "ar": "في بيتي، المطبخ كبير.",
-   "bytes": 30912
+   "bytes": 19584
   },
   {
    "line": 15,
@@ -122,7 +122,7 @@
    "sentence_id": "fr-a1-day24-s15",
    "fr": "Bienvenue chez toi !",
    "ar": "أهلاً بيك في بيتك!",
-   "bytes": 16512
+   "bytes": 12864
   },
   {
    "line": 16,
@@ -130,7 +130,7 @@
    "sentence_id": "fr-a1-day24-s16",
    "fr": "Tu veux un café ?",
    "ar": "عايز قهوة؟",
-   "bytes": 13632
+   "bytes": 8832
   },
   {
    "line": 17,
@@ -138,7 +138,7 @@
    "sentence_id": "fr-a1-day24-s17",
    "fr": "Oui, avec du lait, s'il te plaît.",
    "ar": "أيوه، بلبن، لو سمحتي.",
-   "bytes": 24192
+   "bytes": 15744
   },
   {
    "line": 18,
@@ -146,23 +146,135 @@
    "sentence_id": "fr-a1-day24-s18",
    "fr": "On y va !",
    "ar": "يلا بينا!",
-   "bytes": 9984
+   "bytes": 7488
   },
   {
    "line": 19,
    "file": "day24-line019.mp3",
    "sentence_id": "fr-a1-day24-s19",
-   "fr": "Quel temps fait-il demain ?",
-   "ar": "الجو هيبقى عامل إزاي بكره؟",
-   "bytes": 22848
+   "fr": "Tu fais quoi le week-end ?",
+   "ar": "بتعمل إيه في الويك إند؟",
+   "bytes": 13632
   },
   {
    "line": 20,
    "file": "day24-line020.mp3",
    "sentence_id": "fr-a1-day24-s20",
+   "fr": "Je fais du sport le matin. Je joue au football.",
+   "ar": "بعمل رياضة الصبح. بلعب كورة.",
+   "bytes": 27072
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "fr-a1-day24-s21",
+   "fr": "J'aime lire et aller au cinéma.",
+   "ar": "أنا بحب أقرا وأروح السينما.",
+   "bytes": 20352
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "fr-a1-day24-s22",
+   "fr": "Il y a un bon film ce soir.",
+   "ar": "فيه فيلم حلو الليلة.",
+   "bytes": 16128
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "fr-a1-day24-s23",
+   "fr": "On y va ensemble ?",
+   "ar": "نروح مع بعض؟",
+   "bytes": 11712
+  },
+  {
+   "line": 24,
+   "file": "day24-line024.mp3",
+   "sentence_id": "fr-a1-day24-s24",
+   "fr": "Oui, j'ai rendez-vous avec toi à huit heures.",
+   "ar": "أيوه، عندنا ميعاد الساعة تمانية.",
+   "bytes": 23424
+  },
+  {
+   "line": 25,
+   "file": "day24-line025.mp3",
+   "sentence_id": "fr-a1-day24-s25",
+   "fr": "On se retrouve où ?",
+   "ar": "هنتقابل فين؟",
+   "bytes": 11328
+  },
+  {
+   "line": 26,
+   "file": "day24-line026.mp3",
+   "sentence_id": "fr-a1-day24-s26",
+   "fr": "Devant le cinéma. Je ne suis jamais en retard.",
+   "ar": "قدام السينما. أنا عمري ما اتأخر.",
+   "bytes": 26304
+  },
+  {
+   "line": 27,
+   "file": "day24-line027.mp3",
+   "sentence_id": "fr-a1-day24-s27",
+   "fr": "Il y a trois chambres chez toi ?",
+   "ar": "بيتك فيه تلات أوض؟",
+   "bytes": 16128
+  },
+  {
+   "line": 28,
+   "file": "day24-line028.mp3",
+   "sentence_id": "fr-a1-day24-s28",
+   "fr": "Oui, et un grand balcon. Le salon est lumineux.",
+   "ar": "أيوه، وبلكونة كبيرة. والصالة منورة.",
+   "bytes": 32064
+  },
+  {
+   "line": 29,
+   "file": "day24-line029.mp3",
+   "sentence_id": "fr-a1-day24-s29",
+   "fr": "Je veux visiter ta maison.",
+   "ar": "عايزة أزور بيتك.",
+   "bytes": 15168
+  },
+  {
+   "line": 30,
+   "file": "day24-line030.mp3",
+   "sentence_id": "fr-a1-day24-s30",
+   "fr": "Bienvenue chez moi quand tu veux.",
+   "ar": "أهلاً بيكي في بيتي في أي وقت.",
+   "bytes": 17088
+  },
+  {
+   "line": 31,
+   "file": "day24-line031.mp3",
+   "sentence_id": "fr-a1-day24-s31",
+   "fr": "Il fait chaud en été, non ?",
+   "ar": "الجو حر في الصيف، مش كده؟",
+   "bytes": 16704
+  },
+  {
+   "line": 32,
+   "file": "day24-line032.mp3",
+   "sentence_id": "fr-a1-day24-s32",
+   "fr": "Oui, mais le printemps est ma saison préférée.",
+   "ar": "أيوه، بس الربيع فصلي المفضل.",
+   "bytes": 26304
+  },
+  {
+   "line": 33,
+   "file": "day24-line033.mp3",
+   "sentence_id": "fr-a1-day24-s33",
+   "fr": "Quel temps fait-il demain ?",
+   "ar": "الجو هيبقى عامل إزاي بكره؟",
+   "bytes": 13824
+  },
+  {
+   "line": 34,
+   "file": "day24-line034.mp3",
+   "sentence_id": "fr-a1-day24-s34",
    "fr": "Il pleut, prends un parapluie.",
    "ar": "هتمطر، خد شمسية.",
-   "bytes": 27072
+   "bytes": 18048
   }
  ]
 }
