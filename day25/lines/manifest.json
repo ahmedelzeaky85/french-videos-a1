@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "fr-a1-day25-s01",
+   "fr": "J'ai rendez-vous à trois heures.",
+   "ar": "عندي ميعاد الساعة تلاتة",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "fr-a1-day25-s02",
+   "fr": "Tu es libre demain ?",
+   "ar": "إنت فاضي بكره؟",
+   "bytes": 10944
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "fr-a1-day25-s03",
+   "fr": "On se retrouve où ?",
+   "ar": "هنتقابل فين؟",
+   "bytes": 12480
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "fr-a1-day25-s04",
+   "fr": "Devant le café.",
+   "ar": "قدام الكافيه",
+   "bytes": 13056
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "fr-a1-day25-s05",
+   "fr": "Je suis en retard.",
+   "ar": "أنا متأخر",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "fr-a1-day25-s06",
+   "fr": "Désolé, j'arrive.",
+   "ar": "آسف، جاي",
+   "bytes": 18816
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "fr-a1-day25-s07",
+   "fr": "Je ne peux pas venir.",
+   "ar": "مش هقدر آجي",
+   "bytes": 13056
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "fr-a1-day25-s08",
+   "fr": "Peut-on remettre à lundi ?",
+   "ar": "ينفع نأجل للاتنين؟",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "fr-a1-day25-s09",
+   "fr": "Pas de problème.",
+   "ar": "مفيش مشكلة",
+   "bytes": 10368
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "fr-a1-day25-s10",
+   "fr": "À tout à l'heure.",
+   "ar": "أشوفك بعد شوية",
+   "bytes": 9024
+  }
+ ]
+}
