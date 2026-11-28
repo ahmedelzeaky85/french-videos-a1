@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "fr-a1-day22-s01",
+   "fr": "J'aime lire.",
+   "ar": "بحب أقرا",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "fr-a1-day22-s02",
+   "fr": "Je joue au football.",
+   "ar": "بلعب كورة",
+   "bytes": 20736
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "fr-a1-day22-s03",
+   "fr": "Elle aime nager.",
+   "ar": "بتحب تعوم",
+   "bytes": 19200
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "fr-a1-day22-s04",
+   "fr": "Nous aimons voyager.",
+   "ar": "بنحب نسافر",
+   "bytes": 17472
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "fr-a1-day22-s05",
+   "fr": "Je fais du sport le matin.",
+   "ar": "بعمل رياضة الصبح",
+   "bytes": 16896
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "fr-a1-day22-s06",
+   "fr": "Tu fais quoi le week-end ?",
+   "ar": "بتعمل إيه في الويك إند؟",
+   "bytes": 12672
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "fr-a1-day22-s07",
+   "fr": "Je vais au cinéma.",
+   "ar": "رايح السينما",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "fr-a1-day22-s08",
+   "fr": "Il joue de la guitare.",
+   "ar": "بيعزف جيتار",
+   "bytes": 16896
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "fr-a1-day22-s09",
+   "fr": "Je préfère la musique.",
+   "ar": "أفضّل الموسيقى",
+   "bytes": 20736
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "fr-a1-day22-s10",
+   "fr": "C'est mon passe-temps préféré.",
+   "ar": "ده هوايتي المفضلة",
+   "bytes": 23232
+  }
+ ]
+}
