@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "fr-a1-day18-s01",
+   "fr": "Omar, tu travailles aujourd'hui ?",
+   "ar": "عمر، هتشتغل النهارده؟",
+   "bytes": 23808
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "fr-a1-day18-s02",
+   "fr": "Oui, je commence à huit heures.",
+   "ar": "أيوه، هبدأ الساعة تمانية.",
+   "bytes": 33024
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "fr-a1-day18-s03",
+   "fr": "Tu travailles dans une banque ?",
+   "ar": "بتشتغل في بنك؟",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "fr-a1-day18-s04",
+   "fr": "Oui, j'aime mon travail.",
+   "ar": "أيوه، بحب شغلي.",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "fr-a1-day18-s05",
+   "fr": "Tu vas au travail en bus ?",
+   "ar": "بتروح الشغل بالأتوبيس؟",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "fr-a1-day18-s06",
+   "fr": "Oui. Je me lève à sept heures.",
+   "ar": "أيوه. بصحى الساعة سبعة.",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "fr-a1-day18-s07",
+   "fr": "Moi, je prends le petit déjeuner avec ma famille.",
+   "ar": "أنا بفطر مع عيلتي.",
+   "bytes": 45888
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "fr-a1-day18-s08",
+   "fr": "Tu parles français avec ta mère ?",
+   "ar": "بتتكلمي فرنسي مع أمك؟",
+   "bytes": 20544
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "fr-a1-day18-s09",
+   "fr": "Oui, nous parlons français ensemble.",
+   "ar": "أيوه، بنتكلم فرنسي مع بعض.",
+   "bytes": 36288
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "fr-a1-day18-s10",
+   "fr": "Où habites-tu ?",
+   "ar": "بتسكني فين؟",
+   "bytes": 14592
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "fr-a1-day18-s11",
+   "fr": "J'habite à Paris. Et toi ?",
+   "ar": "بسكن في باريس. وإنت؟",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "fr-a1-day18-s12",
+   "fr": "J'habite au Caire.",
+   "ar": "بسكن في القاهرة.",
+   "bytes": 19584
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "fr-a1-day18-s13",
+   "fr": "Qu'est-ce que c'est ?",
+   "ar": "ده إيه؟",
+   "bytes": 13248
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "fr-a1-day18-s14",
+   "fr": "C'est mon passeport. Je voyage demain.",
+   "ar": "ده جوازي. هسافر بكره.",
+   "bytes": 32064
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "fr-a1-day18-s15",
+   "fr": "Le train part à neuf heures.",
+   "ar": "القطر بيمشي الساعة تسعة.",
+   "bytes": 22272
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "fr-a1-day18-s16",
+   "fr": "Un billet pour Paris, s'il vous plaît.",
+   "ar": "تذكرة لباريس لو سمحت.",
+   "bytes": 23424
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "fr-a1-day18-s17",
+   "fr": "Bon voyage, Omar !",
+   "ar": "رحلة سعيدة يا عمر!",
+   "bytes": 19392
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "fr-a1-day18-s18",
+   "fr": "Merci. À bientôt !",
+   "ar": "شكراً. أشوفك قريب!",
+   "bytes": 20352
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "fr-a1-day18-s19",
+   "fr": "Bonne nuit.",
+   "ar": "تصبح على خير.",
+   "bytes": 11328
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "fr-a1-day18-s20",
+   "fr": "Bonne nuit, Sara.",
+   "ar": "تصبح على خير يا سارة.",
+   "bytes": 14784
+  }
+ ]
+}
