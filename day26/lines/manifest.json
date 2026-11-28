@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day26-s01",
    "fr": "Allô ?",
    "ar": "ألو؟",
-   "bytes": 6144
+   "bytes": 11328
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day26-s02",
    "fr": "C'est Omar à l'appareil.",
    "ar": "عمر معاك",
-   "bytes": 15552
+   "bytes": 12864
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day26-s03",
    "fr": "Je voudrais parler à Sara.",
    "ar": "عايز أكلم سارة",
-   "bytes": 19392
+   "bytes": 13824
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day26-s04",
    "fr": "Ne quittez pas.",
    "ar": "استنى على الخط",
-   "bytes": 17664
+   "bytes": 7680
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day26-s05",
    "fr": "Je vous rappelle plus tard.",
    "ar": "هكلمك تاني بعدين",
-   "bytes": 21120
+   "bytes": 9984
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day26-s06",
    "fr": "Je t'envoie un message.",
    "ar": "هبعتلك رسالة",
-   "bytes": 13440
+   "bytes": 11712
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day26-s07",
    "fr": "Quel est ton numéro ?",
    "ar": "رقمك كام؟",
-   "bytes": 10752
+   "bytes": 11328
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day26-s08",
    "fr": "Je n'ai plus de batterie.",
    "ar": "البطارية خلصت",
-   "bytes": 11136
+   "bytes": 10560
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day26-s09",
    "fr": "Tu peux répéter ?",
    "ar": "ينفع تعيد؟",
-   "bytes": 9984
+   "bytes": 9792
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day26-s10",
    "fr": "Parle plus lentement, s'il te plaît.",
    "ar": "اتكلم أبطأ لو سمحت",
-   "bytes": 14976
+   "bytes": 14400
   }
  ]
 }
