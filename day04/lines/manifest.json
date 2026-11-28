@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "fr-a1-day04-s01",
+   "fr": "J'ai un frère.",
+   "ar": "عندي أخ",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "fr-a1-day04-s02",
+   "fr": "Tu as une sœur ?",
+   "ar": "عندك أخت؟",
+   "bytes": 12288
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "fr-a1-day04-s03",
+   "fr": "Il a une voiture.",
+   "ar": "عنده عربية",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "fr-a1-day04-s04",
+   "fr": "Elle a deux enfants.",
+   "ar": "عندها ولدين",
+   "bytes": 14016
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "fr-a1-day04-s05",
+   "fr": "Nous avons une maison.",
+   "ar": "عندنا بيت",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "fr-a1-day04-s06",
+   "fr": "Vous avez le temps ?",
+   "ar": "عندكم وقت؟",
+   "bytes": 9024
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "fr-a1-day04-s07",
+   "fr": "Ils ont faim.",
+   "ar": "هم جعانين",
+   "bytes": 24960
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "fr-a1-day04-s08",
+   "fr": "J'ai soif.",
+   "ar": "أنا عطشان",
+   "bytes": 20736
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "fr-a1-day04-s09",
+   "fr": "J'ai froid.",
+   "ar": "أنا برده",
+   "bytes": 9408
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "fr-a1-day04-s10",
+   "fr": "J'ai chaud.",
+   "ar": "أنا حران",
+   "bytes": 7296
+  }
+ ]
+}
