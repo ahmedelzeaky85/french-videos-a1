@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "fr-a1-day13-s01",
+   "fr": "Je travaille dans une banque.",
+   "ar": "بشتغل في بنك",
+   "bytes": 14400
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "fr-a1-day13-s02",
+   "fr": "Il est ingénieur.",
+   "ar": "هو مهندس",
+   "bytes": 13440
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "fr-a1-day13-s03",
+   "fr": "Elle est infirmière.",
+   "ar": "هي ممرضة",
+   "bytes": 14400
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "fr-a1-day13-s04",
+   "fr": "Quel est votre métier ?",
+   "ar": "شغلك إيه؟",
+   "bytes": 14400
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "fr-a1-day13-s05",
+   "fr": "Je suis professeur.",
+   "ar": "أنا مدرس",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "fr-a1-day13-s06",
+   "fr": "Je commence à huit heures.",
+   "ar": "ببدأ الساعة تمانية",
+   "bytes": 13440
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "fr-a1-day13-s07",
+   "fr": "Je finis à cinq heures.",
+   "ar": "بخلص الساعة خمسة",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "fr-a1-day13-s08",
+   "fr": "J'ai une réunion aujourd'hui.",
+   "ar": "عندي اجتماع النهارده",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "fr-a1-day13-s09",
+   "fr": "Mon bureau est près d'ici.",
+   "ar": "مكتبي قريب من هنا",
+   "bytes": 17280
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "fr-a1-day13-s10",
+   "fr": "J'aime mon travail.",
+   "ar": "بحب شغلي",
+   "bytes": 12288
+  }
+ ]
+}
