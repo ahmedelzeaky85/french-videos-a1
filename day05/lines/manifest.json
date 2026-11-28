@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-a1-day05-s01",
+   "fr": "Je voudrais de l'eau.",
+   "ar": "عايز مية لو سمحت",
+   "bytes": 11136
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-a1-day05-s02",
+   "fr": "Un café, s'il vous plaît.",
+   "ar": "قهوة من فضلك",
+   "bytes": 15744
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-a1-day05-s03",
+   "fr": "J'ai faim.",
+   "ar": "أنا جعان",
+   "bytes": 9600
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-a1-day05-s04",
+   "fr": "Le pain est bon.",
+   "ar": "العيش حلو",
+   "bytes": 19008
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-a1-day05-s05",
+   "fr": "Je mange du riz.",
+   "ar": "باكل رز",
+   "bytes": 16320
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-a1-day05-s06",
+   "fr": "Tu bois du thé ?",
+   "ar": "بتشرب شاي؟",
+   "bytes": 10368
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-a1-day05-s07",
+   "fr": "Du lait et du sucre.",
+   "ar": "لبن وسكر",
+   "bytes": 15360
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-a1-day05-s08",
+   "fr": "C'est délicieux.",
+   "ar": "ده لذيذ",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-a1-day05-s09",
+   "fr": "L'addition, s'il vous plaît.",
+   "ar": "الحساب لو سمحت",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-a1-day05-s10",
+   "fr": "Je préfère le poulet.",
+   "ar": "أفضّل الفراخ",
+   "bytes": 12096
+  }
+ ]
+}
