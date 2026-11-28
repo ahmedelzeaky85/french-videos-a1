@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day17-s01",
    "fr": "Un billet pour Paris, s'il vous plaît.",
    "ar": "تذكرة لباريس لو سمحت",
-   "bytes": 19200
+   "bytes": 14400
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day17-s02",
    "fr": "Le train part à neuf heures.",
    "ar": "القطر بيمشي الساعة تسعة",
-   "bytes": 20928
+   "bytes": 15360
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day17-s03",
    "fr": "Quel quai ?",
    "ar": "أنهي رصيف؟",
-   "bytes": 7680
+   "bytes": 7104
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day17-s04",
    "fr": "Je cherche l'aéroport.",
    "ar": "بدور على المطار",
-   "bytes": 15552
+   "bytes": 11520
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day17-s05",
    "fr": "Où est ma valise ?",
    "ar": "فين شنطتي؟",
-   "bytes": 11520
+   "bytes": 9600
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day17-s06",
    "fr": "Voici mon passeport.",
    "ar": "ده جوازي",
-   "bytes": 13632
+   "bytes": 11136
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day17-s07",
    "fr": "J'ai réservé une chambre.",
    "ar": "حجزت أوضة",
-   "bytes": 14400
+   "bytes": 12096
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day17-s08",
    "fr": "Je voudrais un taxi.",
    "ar": "عايز تاكسي",
-   "bytes": 12480
+   "bytes": 10752
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day17-s09",
    "fr": "C'est combien pour aller au centre ?",
    "ar": "بكام للمركز؟",
-   "bytes": 19008
+   "bytes": 15552
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day17-s10",
    "fr": "Bon voyage !",
    "ar": "رحلة سعيدة",
-   "bytes": 12864
+   "bytes": 8640
   }
  ]
 }
