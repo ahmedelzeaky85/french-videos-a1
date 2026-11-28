@@ -1,0 +1,88 @@
+{
+ "level": "p",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep03-line001.mp3",
+   "sentence_id": "fr-prep03-s01",
+   "fr": "ch : chat",
+   "ar": "صوت ش، زي كلمة قطة",
+   "bytes": 34752
+  },
+  {
+   "line": 2,
+   "file": "prep03-line002.mp3",
+   "sentence_id": "fr-prep03-s02",
+   "fr": "gn : montagne",
+   "ar": "صوت ني، زي كلمة جبل",
+   "bytes": 39936
+  },
+  {
+   "line": 3,
+   "file": "prep03-line003.mp3",
+   "sentence_id": "fr-prep03-s03",
+   "fr": "eu : deux",
+   "ar": "صوت بين الأو والإي، زي كلمة اتنين",
+   "bytes": 31488
+  },
+  {
+   "line": 4,
+   "file": "prep03-line004.mp3",
+   "sentence_id": "fr-prep03-s04",
+   "fr": "oi : moi",
+   "ar": "صوت وا، زي كلمة أنا",
+   "bytes": 24000
+  },
+  {
+   "line": 5,
+   "file": "prep03-line005.mp3",
+   "sentence_id": "fr-prep03-s05",
+   "fr": "ai : maison",
+   "ar": "صوت إيه، زي كلمة بيت",
+   "bytes": 33216
+  },
+  {
+   "line": 6,
+   "file": "prep03-line006.mp3",
+   "sentence_id": "fr-prep03-s06",
+   "fr": "ou : vous",
+   "ar": "صوت أو، زي كلمة إنتم",
+   "bytes": 28608
+  },
+  {
+   "line": 7,
+   "file": "prep03-line007.mp3",
+   "sentence_id": "fr-prep03-s07",
+   "fr": "qu : quoi",
+   "ar": "صوت ك، زي كلمة إيه",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "prep03-line008.mp3",
+   "sentence_id": "fr-prep03-s08",
+   "fr": "ill : fille",
+   "ar": "صوت ي، زي كلمة بنت",
+   "bytes": 34752
+  },
+  {
+   "line": 9,
+   "file": "prep03-line009.mp3",
+   "sentence_id": "fr-prep03-s09",
+   "fr": "ph : photo",
+   "ar": "صوت ف، زي كلمة صورة",
+   "bytes": 36288
+  },
+  {
+   "line": 10,
+   "file": "prep03-line010.mp3",
+   "sentence_id": "fr-prep03-s10",
+   "fr": "j : jour",
+   "ar": "صوت ج خفيفة، زي كلمة يوم",
+   "bytes": 37440
+  }
+ ]
+}

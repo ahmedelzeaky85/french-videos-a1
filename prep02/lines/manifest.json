@@ -1,0 +1,104 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep02-line001.mp3",
+   "sentence_id": "fr-prep02-s01",
+   "fr": "é · été",
+   "ar": "الإيه المقفولة، زي كلمة صيف. العلامة بتميل لفوق ناحية اليمين.",
+   "bytes": 14976
+  },
+  {
+   "line": 2,
+   "file": "prep02-line002.mp3",
+   "sentence_id": "fr-prep02-s02",
+   "fr": "è · mère",
+   "ar": "الإيه المفتوحة، زي كلمة أم.",
+   "bytes": 18240
+  },
+  {
+   "line": 3,
+   "file": "prep02-line003.mp3",
+   "sentence_id": "fr-prep02-s03",
+   "fr": "ê · fête",
+   "ar": "زي اللي قبلها تقريباً، العلامة شكل القبعة، وبتظهر في كلمة حفلة.",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "prep02-line004.mp3",
+   "sentence_id": "fr-prep02-s04",
+   "fr": "à · là",
+   "ar": "حرف أ بعلامة، وبيتنطق زي الأول، العلامة بتفرق في المعنى بس.",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "prep02-line005.mp3",
+   "sentence_id": "fr-prep02-s05",
+   "fr": "ç · français",
+   "ar": "حرف سي بذيل صغير. بيتنطق سين، زي كلمة فرنسي.",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "prep02-line006.mp3",
+   "sentence_id": "fr-prep02-s06",
+   "fr": "ô · hôtel",
+   "ar": "حرف أو بقبعة، بيتنطق أو طويلة.",
+   "bytes": 14208
+  },
+  {
+   "line": 7,
+   "file": "prep02-line007.mp3",
+   "sentence_id": "fr-prep02-s07",
+   "fr": "ï · naïf",
+   "ar": "نقطتين فوق الحرف معناهم إنك تنطق الحرفين منفصلين.",
+   "bytes": 17856
+  },
+  {
+   "line": 8,
+   "file": "prep02-line008.mp3",
+   "sentence_id": "fr-prep02-s08",
+   "fr": "Lettres muettes : petit · grand · chat · vous",
+   "ar": "كلمات بحروف صامتة",
+   "bytes": 33792
+  },
+  {
+   "line": 9,
+   "file": "prep02-line009.mp3",
+   "sentence_id": "fr-prep02-s09",
+   "fr": "Voyelles nasales : bon · pain · vin · enfant",
+   "ar": "الأصوات الأنفية",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "prep02-line010.mp3",
+   "sentence_id": "fr-prep02-s10",
+   "fr": "Le son OU : bonjour · beaucoup · pour",
+   "ar": "صوت أو",
+   "bytes": 29376
+  },
+  {
+   "line": 11,
+   "file": "prep02-line011.mp3",
+   "sentence_id": "fr-prep02-s11",
+   "fr": "Le son U : tu · rue · sur",
+   "ar": "حرف يو الفرنسي",
+   "bytes": 23424
+  },
+  {
+   "line": 12,
+   "file": "prep02-line012.mp3",
+   "sentence_id": "fr-prep02-s12",
+   "fr": "La liaison : les amis · vous avez",
+   "ar": "الربط",
+   "bytes": 17472
+  }
+ ]
+}
