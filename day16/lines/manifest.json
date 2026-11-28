@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day16-s02",
    "fr": "Qu'est-ce que c'est ?",
    "ar": "ده إيه؟",
-   "bytes": 9024
+   "bytes": 8064
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day16-s03",
    "fr": "Où habites-tu ?",
    "ar": "بتسكن فين؟",
-   "bytes": 10368
+   "bytes": 8448
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day16-s04",
    "fr": "Quand est-ce que tu arrives ?",
    "ar": "هتوصل إمتى؟",
-   "bytes": 13056
+   "bytes": 10944
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day16-s05",
    "fr": "Pourquoi tu es triste ?",
    "ar": "ليه حزين؟",
-   "bytes": 13056
+   "bytes": 11520
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day16-s06",
    "fr": "Parce que je suis fatigué.",
    "ar": "علشان أنا تعبان",
-   "bytes": 14592
+   "bytes": 17472
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day16-s07",
    "fr": "Comment ça marche ?",
    "ar": "ده بيشتغل إزاي؟",
-   "bytes": 9792
+   "bytes": 9216
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day16-s08",
    "fr": "Combien de personnes ?",
    "ar": "كام شخص؟",
-   "bytes": 8640
+   "bytes": 9600
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day16-s09",
    "fr": "Quel est ton nom ?",
    "ar": "اسمك إيه؟",
-   "bytes": 8640
+   "bytes": 8064
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day16-s10",
    "fr": "Tu peux m'aider ?",
    "ar": "ينفع تساعدني؟",
-   "bytes": 9984
+   "bytes": 7104
   }
  ]
 }
