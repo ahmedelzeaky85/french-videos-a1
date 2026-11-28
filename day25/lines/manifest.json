@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day25-s01",
    "fr": "J'ai rendez-vous à trois heures.",
    "ar": "عندي ميعاد الساعة تلاتة",
-   "bytes": 20928
+   "bytes": 21312
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day25-s02",
    "fr": "Tu es libre demain ?",
    "ar": "إنت فاضي بكره؟",
-   "bytes": 10944
+   "bytes": 8640
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day25-s03",
    "fr": "On se retrouve où ?",
    "ar": "هنتقابل فين؟",
-   "bytes": 12480
+   "bytes": 8448
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day25-s04",
    "fr": "Devant le café.",
    "ar": "قدام الكافيه",
-   "bytes": 13056
+   "bytes": 17664
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day25-s05",
    "fr": "Je suis en retard.",
    "ar": "أنا متأخر",
-   "bytes": 11904
+   "bytes": 9216
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day25-s06",
    "fr": "Désolé, j'arrive.",
    "ar": "آسف، جاي",
-   "bytes": 18816
+   "bytes": 13440
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day25-s07",
    "fr": "Je ne peux pas venir.",
    "ar": "مش هقدر آجي",
-   "bytes": 13056
+   "bytes": 18816
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day25-s08",
    "fr": "Peut-on remettre à lundi ?",
    "ar": "ينفع نأجل للاتنين؟",
-   "bytes": 19584
+   "bytes": 18432
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day25-s09",
    "fr": "Pas de problème.",
    "ar": "مفيش مشكلة",
-   "bytes": 10368
+   "bytes": 8448
   },
   {
    "line": 10,
@@ -82,7 +82,7 @@
    "sentence_id": "fr-a1-day25-s10",
    "fr": "À tout à l'heure.",
    "ar": "أشوفك بعد شوية",
-   "bytes": 9024
+   "bytes": 7872
   }
  ]
 }
