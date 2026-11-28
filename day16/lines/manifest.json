@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "fr-a1-day16-s01",
+   "fr": "Qui est-ce ?",
+   "ar": "مين ده؟",
+   "bytes": 7296
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "fr-a1-day16-s02",
+   "fr": "Qu'est-ce que c'est ?",
+   "ar": "ده إيه؟",
+   "bytes": 9024
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "fr-a1-day16-s03",
+   "fr": "Où habites-tu ?",
+   "ar": "بتسكن فين؟",
+   "bytes": 10368
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "fr-a1-day16-s04",
+   "fr": "Quand est-ce que tu arrives ?",
+   "ar": "هتوصل إمتى؟",
+   "bytes": 13056
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "fr-a1-day16-s05",
+   "fr": "Pourquoi tu es triste ?",
+   "ar": "ليه حزين؟",
+   "bytes": 13056
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "fr-a1-day16-s06",
+   "fr": "Parce que je suis fatigué.",
+   "ar": "علشان أنا تعبان",
+   "bytes": 14592
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "fr-a1-day16-s07",
+   "fr": "Comment ça marche ?",
+   "ar": "ده بيشتغل إزاي؟",
+   "bytes": 9792
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "fr-a1-day16-s08",
+   "fr": "Combien de personnes ?",
+   "ar": "كام شخص؟",
+   "bytes": 8640
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "fr-a1-day16-s09",
+   "fr": "Quel est ton nom ?",
+   "ar": "اسمك إيه؟",
+   "bytes": 8640
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "fr-a1-day16-s10",
+   "fr": "Tu peux m'aider ?",
+   "ar": "ينفع تساعدني؟",
+   "bytes": 9984
+  }
+ ]
+}
