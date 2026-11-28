@@ -10,7 +10,7 @@
    "sentence_id": "fr-a1-day05-s01",
    "fr": "Je voudrais de l'eau.",
    "ar": "عايز مية لو سمحت",
-   "bytes": 11136
+   "bytes": 9984
   },
   {
    "line": 2,
@@ -18,7 +18,7 @@
    "sentence_id": "fr-a1-day05-s02",
    "fr": "Un café, s'il vous plaît.",
    "ar": "قهوة من فضلك",
-   "bytes": 15744
+   "bytes": 11712
   },
   {
    "line": 3,
@@ -26,7 +26,7 @@
    "sentence_id": "fr-a1-day05-s03",
    "fr": "J'ai faim.",
    "ar": "أنا جعان",
-   "bytes": 9600
+   "bytes": 8256
   },
   {
    "line": 4,
@@ -34,7 +34,7 @@
    "sentence_id": "fr-a1-day05-s04",
    "fr": "Le pain est bon.",
    "ar": "العيش حلو",
-   "bytes": 19008
+   "bytes": 11328
   },
   {
    "line": 5,
@@ -42,7 +42,7 @@
    "sentence_id": "fr-a1-day05-s05",
    "fr": "Je mange du riz.",
    "ar": "باكل رز",
-   "bytes": 16320
+   "bytes": 10560
   },
   {
    "line": 6,
@@ -50,7 +50,7 @@
    "sentence_id": "fr-a1-day05-s06",
    "fr": "Tu bois du thé ?",
    "ar": "بتشرب شاي؟",
-   "bytes": 10368
+   "bytes": 7872
   },
   {
    "line": 7,
@@ -58,7 +58,7 @@
    "sentence_id": "fr-a1-day05-s07",
    "fr": "Du lait et du sucre.",
    "ar": "لبن وسكر",
-   "bytes": 15360
+   "bytes": 13440
   },
   {
    "line": 8,
@@ -66,7 +66,7 @@
    "sentence_id": "fr-a1-day05-s08",
    "fr": "C'est délicieux.",
    "ar": "ده لذيذ",
-   "bytes": 15744
+   "bytes": 13248
   },
   {
    "line": 9,
@@ -74,7 +74,7 @@
    "sentence_id": "fr-a1-day05-s09",
    "fr": "L'addition, s'il vous plaît.",
    "ar": "الحساب لو سمحت",
-   "bytes": 11904
+   "bytes": 13824
   },
   {
    "line": 10,
