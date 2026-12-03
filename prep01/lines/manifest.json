@@ -9,7 +9,7 @@
    "file": "prep01-line001.mp3",
    "sentence_id": "fr-prep01-s01",
    "fr": "A a · avion",
-   "ar": "أ",
+   "ar": "أ · طيارة",
    "bytes": 19008
   },
   {
@@ -17,7 +17,7 @@
    "file": "prep01-line002.mp3",
    "sentence_id": "fr-prep01-s02",
    "fr": "B b · bateau",
-   "ar": "بي",
+   "ar": "بي · مركب",
    "bytes": 20160
   },
   {
@@ -25,7 +25,7 @@
    "file": "prep01-line003.mp3",
    "sentence_id": "fr-prep01-s03",
    "fr": "C c · café",
-   "ar": "سي",
+   "ar": "سي · قهوة",
    "bytes": 16128
   },
   {
@@ -33,7 +33,7 @@
    "file": "prep01-line004.mp3",
    "sentence_id": "fr-prep01-s04",
    "fr": "D d · dame",
-   "ar": "دي",
+   "ar": "دي · مدام",
    "bytes": 27840
   },
   {
@@ -41,7 +41,7 @@
    "file": "prep01-line005.mp3",
    "sentence_id": "fr-prep01-s05",
    "fr": "E e · école",
-   "ar": "إو",
+   "ar": "إو · مدرسة",
    "bytes": 21888
   },
   {
@@ -49,7 +49,7 @@
    "file": "prep01-line006.mp3",
    "sentence_id": "fr-prep01-s06",
    "fr": "F f · fille",
-   "ar": "إف",
+   "ar": "إف · بنت",
    "bytes": 27456
   },
   {
@@ -57,7 +57,7 @@
    "file": "prep01-line007.mp3",
    "sentence_id": "fr-prep01-s07",
    "fr": "G g · gare",
-   "ar": "جي",
+   "ar": "جي · محطة",
    "bytes": 29568
   },
   {
@@ -65,7 +65,7 @@
    "file": "prep01-line008.mp3",
    "sentence_id": "fr-prep01-s08",
    "fr": "H h · hôtel",
-   "ar": "آش",
+   "ar": "آش · فندق",
    "bytes": 28224
   },
   {
@@ -73,7 +73,7 @@
    "file": "prep01-line009.mp3",
    "sentence_id": "fr-prep01-s09",
    "fr": "I i · ici",
-   "ar": "إي",
+   "ar": "إي · هنا",
    "bytes": 16128
   },
   {
@@ -81,7 +81,7 @@
    "file": "prep01-line010.mp3",
    "sentence_id": "fr-prep01-s10",
    "fr": "J j · jour",
-   "ar": "جي",
+   "ar": "جي · يوم",
    "bytes": 26304
   },
   {
@@ -89,7 +89,7 @@
    "file": "prep01-line011.mp3",
    "sentence_id": "fr-prep01-s11",
    "fr": "K k · kilo",
-   "ar": "كا",
+   "ar": "كا · كيلو",
    "bytes": 21696
   },
   {
@@ -97,7 +97,7 @@
    "file": "prep01-line012.mp3",
    "sentence_id": "fr-prep01-s12",
    "fr": "L l · lune",
-   "ar": "إل",
+   "ar": "إل · قمر",
    "bytes": 26112
   },
   {
@@ -105,7 +105,7 @@
    "file": "prep01-line013.mp3",
    "sentence_id": "fr-prep01-s13",
    "fr": "M m · maison",
-   "ar": "إم",
+   "ar": "إم · بيت",
    "bytes": 22656
   },
   {
@@ -113,7 +113,7 @@
    "file": "prep01-line014.mp3",
    "sentence_id": "fr-prep01-s14",
    "fr": "N n · nez",
-   "ar": "إن",
+   "ar": "إن · أنف",
    "bytes": 24000
   },
   {
@@ -121,7 +121,7 @@
    "file": "prep01-line015.mp3",
    "sentence_id": "fr-prep01-s15",
    "fr": "O o · orange",
-   "ar": "أو",
+   "ar": "أو · برتقانة",
    "bytes": 17856
   },
   {
@@ -129,7 +129,7 @@
    "file": "prep01-line016.mp3",
    "sentence_id": "fr-prep01-s16",
    "fr": "P p · pain",
-   "ar": "بي",
+   "ar": "بي · عيش",
    "bytes": 23424
   },
   {
@@ -137,7 +137,7 @@
    "file": "prep01-line017.mp3",
    "sentence_id": "fr-prep01-s17",
    "fr": "Q q · quatre",
-   "ar": "كو",
+   "ar": "كو · أربعة",
    "bytes": 17280
   },
   {
@@ -145,7 +145,7 @@
    "file": "prep01-line018.mp3",
    "sentence_id": "fr-prep01-s18",
    "fr": "R r · rouge",
-   "ar": "إر",
+   "ar": "إر · أحمر",
    "bytes": 26112
   },
   {
@@ -153,7 +153,7 @@
    "file": "prep01-line019.mp3",
    "sentence_id": "fr-prep01-s19",
    "fr": "S s · soleil",
-   "ar": "إس",
+   "ar": "إس · شمس",
    "bytes": 26496
   },
   {
@@ -161,7 +161,7 @@
    "file": "prep01-line020.mp3",
    "sentence_id": "fr-prep01-s20",
    "fr": "T t · table",
-   "ar": "تي",
+   "ar": "تي · ترابيزة",
    "bytes": 25152
   },
   {
@@ -169,7 +169,7 @@
    "file": "prep01-line021.mp3",
    "sentence_id": "fr-prep01-s21",
    "fr": "U u · une",
-   "ar": "أو",
+   "ar": "أو · واحدة",
    "bytes": 23424
   },
   {
@@ -177,7 +177,7 @@
    "file": "prep01-line022.mp3",
    "sentence_id": "fr-prep01-s22",
    "fr": "V v · vélo",
-   "ar": "في",
+   "ar": "في · عجلة",
    "bytes": 28032
   },
   {
@@ -185,7 +185,7 @@
    "file": "prep01-line023.mp3",
    "sentence_id": "fr-prep01-s23",
    "fr": "W w · wagon",
-   "ar": "دوبل في",
+   "ar": "دوبل في · عربية",
    "bytes": 21696
   },
   {
@@ -193,7 +193,7 @@
    "file": "prep01-line024.mp3",
    "sentence_id": "fr-prep01-s24",
    "fr": "X x · taxi",
-   "ar": "إكس",
+   "ar": "إكس · تاكسي",
    "bytes": 28992
   },
   {
@@ -201,7 +201,7 @@
    "file": "prep01-line025.mp3",
    "sentence_id": "fr-prep01-s25",
    "fr": "Y y · yaourt",
-   "ar": "إي جريك",
+   "ar": "إي جريك · زبادي",
    "bytes": 20928
   },
   {
@@ -209,7 +209,7 @@
    "file": "prep01-line026.mp3",
    "sentence_id": "fr-prep01-s26",
    "fr": "Z z · zéro",
-   "ar": "زد",
+   "ar": "زد · صفر",
    "bytes": 27648
   }
  ]
